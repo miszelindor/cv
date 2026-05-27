@@ -1,0 +1,55 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json"
+  ],
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "id": "https://www.credential.net/eb74738e-b3ff-4bef-8a20-f0df97bace18",
+  "name": "Google Ads Search Certification",
+  "description": "Demonstrate your mastery of building and optimizing Google Search campaigns. Certified users will exhibit the ability to leverage automated solutions like Smart Bidding to boost campaign performance for specific marketing objectives.\n\nBy earning the Google Ads Search Certification, Google recognizes your ability to:\n\nTranslate a vision for online marketing into a coherent digital marketing strategy\nDevelop a Google Search strategy with wider company marketing plans\nGenerate a plan to increase leads, sales or web traffic using Google Search\nEnsure your Search marketing plan is aligned with your digital marketing budget",
+  "image": {
+    "id": "https://pdf.ms.credential.net/v2/certificate/image?env=production&credential=0lpgwpoy&variant=medium",
+    "type": "Image"
+  },
+  "issuer": {
+    "type": "Profile",
+    "id": "did:web:api.accredible.com:v1:verifiable_credential:organizations:89126",
+    "name": "Skillshop",
+    "url": "https://skillshop.docebosaas.com/"
+  },
+  "validFrom": "2026-05-22T00:00:00Z",
+  "validUntil": "2027-05-22T00:00:00Z",
+  "credentialSubject": {
+    "type": "AchievementSubject",
+    "identifier": [
+      {
+        "type": "IdentityObject",
+        "hashed": true,
+        "identityHash": "sha256$cd1dbee22d24a233c67618160179f4b896e00fcf53946bb875e6a69f8d56b18a",
+        "identityType": "emailAddress",
+        "salt": "e442db7c71f07e8b0ed4096d5f672bc0"
+      }
+    ],
+    "achievement": {
+      "id": "https://www.credential.net/group/422310",
+      "type": "Achievement",
+      "achievementType": "Achievement",
+      "name": "Google Ads Search Certification",
+      "description": "Demonstrate your mastery of building and optimizing Google Search campaigns. Certified users will exhibit the ability to leverage automated solutions like Smart Bidding to boost campaign performance for specific marketing objectives.\n\nBy earning the Google Ads Search Certification, Google recognizes your ability to:\n\nTranslate a vision for online marketing into a coherent digital marketing strategy\nDevelop a Google Search strategy with wider company marketing plans\nGenerate a plan to increase leads, sales or web traffic using Google Search\nEnsure your Search marketing plan is aligned with your digital marketing budget",
+      "criteria": {
+        "narrative": "https://skillshop.docebosaas.com/learn/course/8692/google-ads-search-certification?generated_by=13027&hash=b4524978352d0935498ad3b74aac7668c08103bb"
+      }
+    }
+  },
+  "proof": {
+    "type": "DataIntegrityProof",
+    "cryptosuite": "eddsa-rdfc-2022",
+    "created": "2026-05-22T13:36:39Z",
+    "verificationMethod": "did:web:api.accredible.com:v1:verifiable_credential:organizations:89126#a67e4458-dc10-11f0-ae13-8f69fb9f91bd",
+    "proofPurpose": "assertionMethod",
+    "proofValue": "z4iDVcq541toB5JXgPdDT7J2u7QyzyycRMVi1gXLQ8rBwnzdH1bKkKx8bGGDGBj7g3tnWPvQL9d4m8nmSDgjeKDhZ"
+  }
+}
